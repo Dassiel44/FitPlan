@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<meta name="theme-color" content="#5f6f27">
+<meta name="theme-color" content="#4a5d43">
 <link rel="manifest" href="manifest.json">
 <link rel="icon" href="icon-192.png">
 <link rel="apple-touch-icon" href="icon-192.png">
@@ -16,8 +16,8 @@ img{max-width:100%}
 /* Concepto: app móvil de una columna, cabecera fija, barra de pestañas inferior y menú lateral para temas.
    Cada paleta define valores claros (--l-*) y oscuros (--d-*); los tokens activos (--bg, --accent...) apuntan a uno u otro. */
 :root{
-  --l-bg:#f6f2df;--l-surface:#fffdf3;--l-surface2:#ece8cf;--l-fg:#2b2f1c;--l-muted:#666a50;--l-line:#ddd8bb;--l-accent:#5f6f27;--l-onaccent:#fffdf3;--l-accent2:#eaa9bb;--l-onaccent2:#3a1f27;
-  --d-bg:#1a1d12;--d-surface:#23271a;--d-surface2:#2d321f;--d-fg:#f1eed8;--d-muted:#a7aa8c;--d-line:#3a4026;--d-accent:#b4c25a;--d-onaccent:#1a1d12;--d-accent2:#e8a9bb;--d-onaccent2:#2b1520;
+  --l-bg:#f4f1ea;--l-surface:#fbf9f4;--l-surface2:#e8e3d6;--l-fg:#25281f;--l-muted:#6b6e5f;--l-line:#dcd6c6;--l-accent:#4a5d43;--l-onaccent:#f7f5ee;--l-accent2:#d9b8a3;--l-onaccent2:#3b2a20;
+  --d-bg:#151813;--d-surface:#1d211a;--d-surface2:#272c22;--d-fg:#ece8dc;--d-muted:#a0a490;--d-line:#333a2c;--d-accent:#a8bd92;--d-onaccent:#141a10;--d-accent2:#d9a98f;--d-onaccent2:#2a1a12;
   --l-ok:#2e7d4f;--d-ok:#5ccf8c;--l-warn:#a8680f;--d-warn:#e7b44f;--l-bad:#b3261e;--d-bad:#ff7a70;
   --bg:var(--l-bg);--surface:var(--l-surface);--surface2:var(--l-surface2);--fg:var(--l-fg);--muted:var(--l-muted);--line:var(--l-line);
   --accent:var(--l-accent);--onaccent:var(--l-onaccent);--accent2:var(--l-accent2);--onaccent2:var(--l-onaccent2);
@@ -27,20 +27,20 @@ img{max-width:100%}
   --r:14px;
   color-scheme:light;
 }
-:root[data-pal="tinta"]{--l-bg:#eef2f7;--l-surface:#ffffff;--l-surface2:#e0e8f1;--l-fg:#0e1f3b;--l-muted:#566884;--l-line:#cbd6e4;--l-accent:#13306b;--l-onaccent:#ffffff;--l-accent2:#0b8a5f;--l-onaccent2:#ffffff;
-  --d-bg:#0b1426;--d-surface:#121e36;--d-surface2:#1a2947;--d-fg:#e8eef8;--d-muted:#93a3bd;--d-line:#243556;--d-accent:#34d39f;--d-onaccent:#062a1d;--d-accent2:#7aa2f7;--d-onaccent2:#0b1426}
-:root[data-pal="terracota"]{--l-bg:#fbf0e8;--l-surface:#fffaf6;--l-surface2:#f4dfd2;--l-fg:#3a2018;--l-muted:#7a584b;--l-line:#ecd2c3;--l-accent:#b24a24;--l-onaccent:#ffffff;--l-accent2:#8cc5ea;--l-onaccent2:#10283a;
-  --d-bg:#1f1411;--d-surface:#2b1c17;--d-surface2:#37251e;--d-fg:#f7e6dc;--d-muted:#bf9f90;--d-line:#473027;--d-accent:#ef8a62;--d-onaccent:#2a120a;--d-accent2:#8cc5ea;--d-onaccent2:#10283a}
-:root[data-pal="magenta"]{--l-bg:#f2f1ee;--l-surface:#ffffff;--l-surface2:#e8e6e1;--l-fg:#22202a;--l-muted:#6a6672;--l-line:#dcd9d2;--l-accent:#bb2649;--l-onaccent:#ffffff;--l-accent2:#0f4c81;--l-onaccent2:#ffffff;
-  --d-bg:#17151b;--d-surface:#211e27;--d-surface2:#2b2733;--d-fg:#f1eff3;--d-muted:#a29dac;--d-line:#35303f;--d-accent:#ee5f84;--d-onaccent:#2a0912;--d-accent2:#6fa4dd;--d-onaccent2:#0c1c2e}
-:root[data-pal="tango"]{--l-bg:#fff5ec;--l-surface:#ffffff;--l-surface2:#ffe6d3;--l-fg:#231f3d;--l-muted:#6a6590;--l-line:#f2d9c6;--l-accent:#d1430f;--l-onaccent:#ffffff;--l-accent2:#5a5b9f;--l-onaccent2:#ffffff;
-  --d-bg:#14122a;--d-surface:#1d1a3a;--d-surface2:#27244b;--d-fg:#f3f0ff;--d-muted:#a9a5d1;--d-line:#34306a;--d-accent:#ff8a4d;--d-onaccent:#2b1204;--d-accent2:#9e9cf0;--d-onaccent2:#141231}
-:root[data-pal="grafito"]{--l-bg:#f1f2ee;--l-surface:#ffffff;--l-surface2:#e4e6df;--l-fg:#1e2220;--l-muted:#5d655e;--l-line:#d3d7cd;--l-accent:#2a302c;--l-onaccent:#e9ff74;--l-accent2:#c8f03c;--l-onaccent2:#1e2220;
-  --d-bg:#121413;--d-surface:#1b1e1c;--d-surface2:#252927;--d-fg:#eef1ea;--d-muted:#98a097;--d-line:#2f3431;--d-accent:#d2f548;--d-onaccent:#151a05;--d-accent2:#8a948c;--d-onaccent2:#121413}
-:root[data-pal="borgona"]{--l-bg:#f7efe8;--l-surface:#fffaf6;--l-surface2:#eadcd2;--l-fg:#2e1218;--l-muted:#7a5560;--l-line:#e2cfc4;--l-accent:#7a1f3a;--l-onaccent:#ffffff;--l-accent2:#c9973b;--l-onaccent2:#2a1b05;
-  --d-bg:#1c0e12;--d-surface:#271319;--d-surface2:#331b22;--d-fg:#f6e8e0;--d-muted:#bb98a0;--d-line:#46252e;--d-accent:#e0728f;--d-onaccent:#2a0b14;--d-accent2:#e0b25a;--d-onaccent2:#2a1b05}
-:root[data-pal="mar"]{--l-bg:#eaf4f4;--l-surface:#ffffff;--l-surface2:#d6e8e8;--l-fg:#0e2a30;--l-muted:#4c6d74;--l-line:#c3dcdc;--l-accent:#0d6a73;--l-onaccent:#ffffff;--l-accent2:#ff7b6b;--l-onaccent2:#3a0d08;
-  --d-bg:#08191c;--d-surface:#0f2428;--d-surface2:#163035;--d-fg:#e3f4f4;--d-muted:#8fb3b8;--d-line:#1f4349;--d-accent:#43c6cf;--d-onaccent:#05242a;--d-accent2:#ff8f80;--d-onaccent2:#3a0d08}
+:root[data-pal="medianoche"]{--l-bg:#f2f3f5;--l-surface:#ffffff;--l-surface2:#e4e7ec;--l-fg:#151c2c;--l-muted:#5d667a;--l-line:#d3d8e0;--l-accent:#1f2f4f;--l-onaccent:#ffffff;--l-accent2:#b8935a;--l-onaccent2:#2a1e0a;
+  --d-bg:#0e1420;--d-surface:#151d2d;--d-surface2:#1e283b;--d-fg:#e8ecf3;--d-muted:#99a3b8;--d-line:#2a3650;--d-accent:#c9a86a;--d-onaccent:#1c1405;--d-accent2:#7f9bc9;--d-onaccent2:#0e1420;}
+:root[data-pal="bosque"]{--l-bg:#f1f4ef;--l-surface:#fbfcfa;--l-surface2:#e0e8de;--l-fg:#14231b;--l-muted:#55695d;--l-line:#cfdacd;--l-accent:#1f5a43;--l-onaccent:#f3f8f4;--l-accent2:#dcc7a1;--l-onaccent2:#33260f;
+  --d-bg:#0d1612;--d-surface:#14201a;--d-surface2:#1c2b23;--d-fg:#e6efe8;--d-muted:#93a89b;--d-line:#27392f;--d-accent:#6fbf9a;--d-onaccent:#07201a;--d-accent2:#d6bd90;--d-onaccent2:#2b200c;}
+:root[data-pal="terracota"]{--l-bg:#f6f0e9;--l-surface:#fcf9f5;--l-surface2:#ebdfd2;--l-fg:#2e1f19;--l-muted:#7a665b;--l-line:#e0d2c3;--l-accent:#a3492d;--l-onaccent:#fff8f3;--l-accent2:#a9b9c4;--l-onaccent2:#17252f;
+  --d-bg:#1b1311;--d-surface:#251a17;--d-surface2:#31231f;--d-fg:#f3e8df;--d-muted:#b49f93;--d-line:#41302a;--d-accent:#dc8a68;--d-onaccent:#2a120a;--d-accent2:#8fa6b5;--d-onaccent2:#101a21;}
+:root[data-pal="ciruela"]{--l-bg:#f6f1f2;--l-surface:#fffcfc;--l-surface2:#eadde0;--l-fg:#2a1820;--l-muted:#78606a;--l-line:#e0d0d5;--l-accent:#6e2c4a;--l-onaccent:#ffffff;--l-accent2:#d4a5ae;--l-onaccent2:#35151e;
+  --d-bg:#1a1218;--d-surface:#231922;--d-surface2:#2e212c;--d-fg:#f2e8ee;--d-muted:#b39ba8;--d-line:#3f2d3b;--d-accent:#d58aa8;--d-onaccent:#2d0f1e;--d-accent2:#d9b3ba;--d-onaccent2:#2a141b;}
+:root[data-pal="pizarra"]{--l-bg:#eff2f4;--l-surface:#ffffff;--l-surface2:#dfe5ea;--l-fg:#1a232b;--l-muted:#5b6872;--l-line:#d0d8de;--l-accent:#35495a;--l-onaccent:#ffffff;--l-accent2:#9cc0d6;--l-onaccent2:#0f2230;
+  --d-bg:#101519;--d-surface:#171e24;--d-surface2:#20282f;--d-fg:#e7edf1;--d-muted:#93a1ab;--d-line:#2c3640;--d-accent:#8cb4cc;--d-onaccent:#0b1a24;--d-accent2:#6f8fa8;--d-onaccent2:#0c1820;}
+:root[data-pal="borgona"]{--l-bg:#f5eee8;--l-surface:#fdf9f5;--l-surface2:#e9dcd1;--l-fg:#2b1519;--l-muted:#7a5d63;--l-line:#dfcfc4;--l-accent:#6d1f30;--l-onaccent:#ffffff;--l-accent2:#bf9b5a;--l-onaccent2:#2b1d07;
+  --d-bg:#170d10;--d-surface:#211317;--d-surface2:#2c1a1f;--d-fg:#f4e8e2;--d-muted:#b8979d;--d-line:#3d242b;--d-accent:#d98a99;--d-onaccent:#2c0b14;--d-accent2:#d3b06a;--d-onaccent2:#2a1c06;}
+:root[data-pal="grafito"]{--l-bg:#f3f2ef;--l-surface:#ffffff;--l-surface2:#e5e3de;--l-fg:#1f1f1d;--l-muted:#66655f;--l-line:#d8d6cf;--l-accent:#2f2f2c;--l-onaccent:#f6f5f1;--l-accent2:#c9b68f;--l-onaccent2:#2a2210;
+  --d-bg:#121211;--d-surface:#1a1a18;--d-surface2:#242421;--d-fg:#ecebe6;--d-muted:#9b9a92;--d-line:#30302c;--d-accent:#d9d4c3;--d-onaccent:#1a1a16;--d-accent2:#b9a578;--d-onaccent2:#1d1708;}
 
 @media (prefers-color-scheme: dark){
   :root:not([data-theme="light"]):not([data-mode="light"]){
@@ -234,7 +234,7 @@ ul.tips{margin:0;padding-left:1.1em;display:flex;flex-direction:column;gap:6px}
 .hc.blank{visibility:hidden}
 textarea.code{width:100%;min-height:110px;border:1px solid var(--line);border-radius:12px;background:var(--bg);color:var(--fg);padding:10px;font:.78rem/1.35 ui-monospace,Menlo,Consolas,monospace;resize:vertical;word-break:break-all}
 .monthnav{display:flex;align-items:center;justify-content:space-between;gap:8px}
-.monthnav b{font-family:var(--font-d);text-transform:capitalize}
+.monthnav b{font-family:var(--font-d)}.monthnav b::first-letter{text-transform:uppercase}
 
 .dchart{display:flex;align-items:flex-end;gap:2px;height:110px;border-bottom:1px solid var(--line)}
 .dcol{flex:1;min-width:0;height:100%;display:flex;flex-direction:column;justify-content:flex-end;align-items:center;position:relative}
@@ -308,12 +308,12 @@ const icon=(n,cls)=>h('span',{class:cls||'',html:IC[n],style:'display:inline-gri
 /* ---------- datos de ejemplo ---------- */
 const STARTER=[
 ['Arroz blanco cocido',130,2.7,28,0.3,0.4],['Frijoles negros cocidos',132,8.9,23.7,0.5,8.7],['Pechuga de pollo cocida',165,31,0,3.6,0],
-['Huevo entero',143,12.6,0.7,9.5,0],['Picadillo de soya (hidratada)',100,16,9,0.3,5],['Chícharos cocidos',118,8.3,21,0.4,8.3],
+['Huevo entero',72,6.3,0.4,4.8,0,'u'],['Picadillo de soya (hidratada)',100,16,9,0.3,5],['Chícharos cocidos',118,8.3,21,0.4,8.3],
 ['Atún en agua (lata)',116,26,0,1,0],['Pescado blanco cocido',105,23,0,1,0],['Yuca hervida',160,1.4,38,0.3,1.8],
-['Papa hervida',87,1.9,20,0.1,1.8],['Boniato hervido',76,1.4,17.7,0.1,2.5],['Plátano fruta',89,1.1,23,0.3,2.6],
+['Papa hervida',87,1.9,20,0.1,1.8],['Boniato hervido',76,1.4,17.7,0.1,2.5],['Plátano fruta',107,1.3,27.6,0.4,3.1,'u'],
 ['Pan blanco',265,9,49,3.2,2.7],['Avena en hojuelas (cruda)',389,16.9,66,6.9,10.6],['Leche en polvo entera',496,26,38,27,0],
 ['Maní',567,25.8,16.1,49.2,8.5],['Aceite',884,0,0,100,0],['Azúcar',387,0,100,0,0]
-].map(([name,kcal,p,c,g,f],i)=>({id:'s'+i,name,kcal,p,c,g,f}));
+].map(([name,kcal,p,c,g,f,unit],i)=>({id:'s'+i,name,kcal,p,c,g,f,unit:unit||'g'}));
 
 const ex=(name,sets,reps,note)=>({id:uid(),name,sets,reps,weight:'',note:note||''});
 const PLAN=()=>[
@@ -356,14 +356,14 @@ const PLAN=()=>[
 /* ---------- estado ---------- */
 const S={
   tab:'inicio', today:ymd(), loaded:false,
-  settings:{pal:'oliva',mode:'auto'},
+  settings:{pal:'salvia',mode:'auto'},
   profile:{height:181,weight:77,age:21,sex:'m',activity:1.375,deficit:15},
   water:{goal:3000,interval:60,from:8,to:22,on:true,days:{}},
   routines:{list:[],done:{}},
   foods:{list:STARTER},
   meal:{type:'Almuerzo',items:[]},
   logs:{}, photos:{}, photosLoaded:false,
-  train:{days:{},rest:[6]}, habits:{list:null}, hmarks:{},
+  train:{days:{},rest:[6]}, habits:{list:null,notif:{on:false,time:'20:00',lastFired:''}}, hmarks:{}, thumbs:{},
   cal:{y:new Date().getFullYear(),m:new Date().getMonth()}, hv:{y:new Date().getFullYear(),m:new Date().getMonth()}
 };
 
@@ -418,6 +418,7 @@ function docOf(k){
   if(k==='settings')return S.settings; if(k==='profile')return S.profile; if(k==='water')return S.water;
   if(k==='routines')return S.routines; if(k==='foods')return S.foods;
   if(k==='train')return S.train; if(k==='habits')return S.habits; if(k.startsWith('hab-'))return S.hmarks[k.slice(4)];
+  if(k.startsWith('thumb-'))return S.thumbs[k.slice(6)];
   if(k.startsWith('log-'))return S.logs[k.slice(4)]; if(k.startsWith('photo-'))return S.photos[k.slice(6)];
 }
 function save(k){ const v=docOf(k); if(v) Store.save(k,v); }
@@ -429,16 +430,18 @@ function applyDoc(k,v){
   else if(k==='routines')S.routines=Object.assign({list:[],done:{}},v);
   else if(k==='foods'&&Array.isArray(v.list))S.foods={list:v.list};
   else if(k==='train')S.train=Object.assign({days:{},rest:[6]},v);
-  else if(k==='habits'&&Array.isArray(v.list))S.habits={list:v.list};
+  else if(k==='habits'&&Array.isArray(v.list))S.habits={list:v.list,notif:Object.assign({on:false,time:'20:00',lastFired:''},v.notif||{})};
+  else if(k.startsWith('thumb-'))S.thumbs[k.slice(6)]=v;
   else if(k.startsWith('hab-'))S.hmarks[k.slice(4)]=v;
   else if(k.startsWith('log-'))S.logs[k.slice(4)]=v;
-  else if(k.startsWith('photo-'))S.photos[k.slice(6)]=v;
+  else if(k.startsWith('photo-'))S.photos[k.slice(6)]=migratePhoto(v);
 }
 function loadLocal(){
   ['settings','profile','water','routines','foods','train','habits'].forEach(k=>applyDoc(k,Store.lget(k)));
   Store.lkeys('log-').forEach(k=>applyDoc(k,Store.lget(k)));
   Store.lkeys('hab-').forEach(k=>applyDoc(k,Store.lget(k)));
-  if(!S.habits.list)S.habits={list:DEFAULT_HABITS()};
+  Store.lkeys('thumb-').forEach(k=>applyDoc(k,Store.lget(k)));
+  if(!S.habits.list)S.habits.list=DEFAULT_HABITS();
   const m=Store.lget('meal'); if(m&&Array.isArray(m.items)) S.meal=m;
 }
 async function loadCloud(){
@@ -451,18 +454,25 @@ async function loadCloud(){
     }catch(e){Store.mode='local';}
   }
   S.loaded=true;
-  if(!S.habits.list)S.habits={list:DEFAULT_HABITS()};
+  if(!S.habits.list)S.habits.list=DEFAULT_HABITS();
   S.water.days=S.water.days||{};
   Store.early.forEach(k=>Store.queue(k,docOf(k)));
   Store.early.clear();
   applyTheme(); go(S.tab); scheduleNext();
 }
-async function loadPhotos(){
-  if(S.photosLoaded) return; S.photosLoaded=true;
-  try{(await IDB.all()).forEach(p=>{S.photos[p.date]=p;});}catch(e){}
-  if(Store.col){
-    try{ const snap=await withTimeout(Store.col.where('kind','==','photo').get(),12000); snap.docs.forEach(d=>applyDoc(d.id,d.data())); }catch(e){}
-  }
+let photosPromise=null;
+/* Comparte una única promesa: si Inicio se dibuja más de una vez durante el arranque
+   (carga local y luego carga en la nube), todas las llamadas esperan los mismos datos
+   y ninguna repinta con las fotos a medio cargar (eso causaba que a veces no se vieran). */
+function loadPhotos(){
+  if(!photosPromise) photosPromise=(async()=>{
+    try{(await IDB.all()).forEach(p=>{S.photos[p.date]=migratePhoto(p);});}catch(e){}
+    if(Store.col){
+      try{ const snap=await withTimeout(Store.col.where('kind','==','photo').get(),12000); snap.docs.forEach(d=>applyDoc(d.id,d.data())); }catch(e){}
+    }
+    S.photosLoaded=true;
+  })();
+  return photosPromise;
 }
 
 /* ---------- interfaz base ---------- */
@@ -489,18 +499,18 @@ function toggle(id,label,checked,on){
 
 /* ---------- temas ---------- */
 const PAL=[
- {id:'oliva',name:'Oliva y mantequilla',a:'#5f6f27',b:'#eaa9bb'},
- {id:'tinta',name:'Tinta y esmeralda',a:'#13306b',b:'#0b8a5f'},
- {id:'terracota',name:'Terracota y cielo',a:'#b24a24',b:'#8cc5ea'},
- {id:'magenta',name:'Cloud Dancer y magenta',a:'#bb2649',b:'#0f4c81'},
- {id:'tango',name:'Tangerine y Blue Iris',a:'#d1430f',b:'#5a5b9f'},
- {id:'grafito',name:'Grafito y lima',a:'#2a302c',b:'#c8f03c'},
- {id:'borgona',name:'Borgoña y oro',a:'#7a1f3a',b:'#c9973b'},
- {id:'mar',name:'Mar y coral',a:'#0d6a73',b:'#ff7b6b'}
+ {id:'salvia',name:'Salvia y arcilla',a:'#4a5d43',b:'#d9b8a3'},
+ {id:'medianoche',name:'Medianoche y latón',a:'#1f2f4f',b:'#b8935a'},
+ {id:'bosque',name:'Bosque y arena',a:'#1f5a43',b:'#dcc7a1'},
+ {id:'terracota',name:'Terracota y lino',a:'#a3492d',b:'#a9b9c4'},
+ {id:'ciruela',name:'Ciruela y rosa antiguo',a:'#6e2c4a',b:'#d4a5ae'},
+ {id:'pizarra',name:'Pizarra y hielo',a:'#35495a',b:'#9cc0d6'},
+ {id:'borgona',name:'Borgoña y oro viejo',a:'#6d1f30',b:'#bf9b5a'},
+ {id:'grafito',name:'Grafito y arena',a:'#2f2f2c',b:'#c9b68f'}
 ];
 function applyTheme(){
   const r=document.documentElement;
-  r.dataset.pal=S.settings.pal;
+  r.dataset.pal=PAL.some(p=>p.id===S.settings.pal)?S.settings.pal:'salvia';
   if(S.settings.mode==='auto') delete r.dataset.mode; else r.dataset.mode=S.settings.mode;
 }
 function renderDrawer(){
@@ -616,7 +626,8 @@ function renderPerfilResults(el){
 const ZERO=()=>({kcal:0,p:0,c:0,g:0,f:0});
 function sumOf(arr,pick){const t=ZERO();arr.forEach(x=>{const s=pick?pick(x):x;for(const k of ['kcal','p','c','g','f'])t[k]+=s[k]||0;});return t;}
 function dayMeals(date){const L=S.logs[date.slice(0,7)];return (L&&L.days&&L.days[date]&&L.days[date].meals)||[];}
-const per=(it)=>{const k=it.grams/100;return {kcal:it.kcal*k,p:it.p*k,c:it.c*k,g:it.g*k,f:it.f*k};};
+const unitSuf=u=>u==='u'?'ud':u==='ml'?'ml':'g';
+const per=(it)=>{const k=it.unit==='u'?it.grams:it.grams/100;return {kcal:it.kcal*k,p:it.p*k,c:it.c*k,g:it.g*k,f:it.f*k};};
 const rnd=o=>{const r={};for(const k in o)r[k]=typeof o[k]==='number'?Math.round(o[k]*10)/10:o[k];return r;};
 
 function viewComida(v){
@@ -639,22 +650,25 @@ const MEALS=['Desayuno','Almuerzo','Comida','Merienda','Otro'];
 function renderBuilder(el,refresh,rebuild){
   const m=S.meal, foods=[...S.foods.list].sort((a,b)=>a.name.localeCompare(b.name,'es'));
   const sel=h('select',{id:'b-food'},foods.map(f=>h('option',{value:f.id},f.name)));
-  const gr=h('input',{id:'b-g',type:'number',inputmode:'decimal',step:'any',placeholder:'gramos'});
+  const curF=()=>S.foods.list.find(x=>x.id===sel.value);
+  const emU=h('em',{},unitSuf((curF()||{}).unit));
+  const gr=h('input',{id:'b-g',type:'number',inputmode:'decimal',step:'any',value:(curF()||{}).unit==='u'?'1':'',placeholder:(curF()||{}).unit==='u'?'unidades':'cantidad'});
+  sel.addEventListener('change',()=>{const f=curF()||{}; emU.textContent=unitSuf(f.unit); gr.placeholder=f.unit==='u'?'unidades':'cantidad'; if(f.unit==='u'&&!gr.value)gr.value='1';});
   const addBtn=()=>{
-    const f=S.foods.list.find(x=>x.id===sel.value), g=num(gr.value,0);
-    if(!f) return toast('Primero crea un alimento.'); if(g<=0) return toast('Escribe los gramos.');
-    m.items.push({name:f.name,grams:g,kcal:f.kcal,p:f.p,c:f.c,g:f.g,f:f.f}); Store.lset('meal',m); rebuild();
+    const f=curF(), g=num(gr.value,0);
+    if(!f) return toast('Primero crea un alimento.'); if(g<=0) return toast('Escribe la cantidad.');
+    m.items.push({name:f.name,grams:g,kcal:f.kcal,p:f.p,c:f.c,g:f.g,f:f.f,unit:f.unit||'g'}); Store.lset('meal',m); rebuild();
   };
   const tot=sumOf(m.items,per);
   el.replaceChildren(card('Armar comida',[
     h('div',{class:'seg wrap'},MEALS.map(x=>h('button',{type:'button','aria-pressed':String(m.type===x),onclick:()=>{m.type=x;Store.lset('meal',m);rebuild();}},x))),
     h('div',{class:'row',style:'flex-wrap:nowrap'},
-      h('div',{class:'inp grow'},sel),h('div',{class:'inp',style:'width:110px'},gr,h('em',{},'g'))),
+      h('div',{class:'inp grow'},sel),h('div',{class:'inp',style:'width:110px'},gr,emU)),
     h('div',{class:'row'},h('button',{class:'btn alt grow',type:'button',onclick:addBtn},'Añadir a la comida'),
       h('button',{class:'btn ghost',type:'button',onclick:()=>foodSheet(null,rebuild)},'Nuevo alimento')),
     m.items.length?h('ul',{class:'list'},m.items.map((it,i)=>{const x=per(it);return h('li',{class:'item'},
       h('div',{class:'grow'},h('div',{class:'t'},it.name),h('div',{class:'small muted num'},r0(x.kcal)+' kcal · P '+r1(x.p)+' · C '+r1(x.c)+' · G '+r1(x.g)+' · F '+r1(x.f))),
-      h('div',{class:'inp',style:'width:92px;min-height:40px'},h('input',{type:'number',inputmode:'decimal',step:'any','aria-label':'Gramos de '+it.name,value:it.grams,onchange:e=>{it.grams=Math.max(1,num(e.target.value,it.grams));Store.lset('meal',m);rebuild();}}),h('em',{},'g')),
+      h('div',{class:'inp',style:'width:92px;min-height:40px'},h('input',{type:'number',inputmode:'decimal',step:'any','aria-label':'Cantidad de '+it.name,value:it.grams,onchange:e=>{it.grams=Math.max(1,num(e.target.value,it.grams));Store.lset('meal',m);rebuild();}}),h('em',{},unitSuf(it.unit))),
       h('button',{class:'icon-btn',style:'width:38px;height:38px',type:'button','aria-label':'Quitar '+it.name,html:IC.trash,onclick:()=>{m.items.splice(i,1);Store.lset('meal',m);rebuild();}}));})):
       h('p',{class:'small muted'},'Añade lo que comiste, por ejemplo 300 g de arroz, 50 g de pollo y 200 g de frijoles. El total aparece aquí abajo.'),
     m.items.length?h('div',{class:'card tint'},h('div',{class:'row sb'},h('b',{},'Total de esta comida'),h('b',{class:'num'},r0(tot.kcal)+' kcal')),
@@ -663,9 +677,9 @@ function renderBuilder(el,refresh,rebuild){
       h('button',{class:'btn ghost',type:'button',onclick:()=>{m.items=[];Store.lset('meal',m);rebuild();}},'Vaciar')):null,
     h('details',{class:'in'},h('summary',{},'Mis alimentos',h('span',{class:'muted small'},foods.length)),
       h('div',{class:'stack',style:'margin-top:10px'},
-        h('p',{class:'small muted'},'Valores aproximados por cada 100 g. Edítalos con los de tu etiqueta o tu receta.'),
+        h('p',{class:'small muted'},'Puedes anotar cada alimento por cada 100 g, por cada 100 ml o por unidad (huevo, plátano…). Edítalos con los de tu etiqueta o tu receta.'),
         h('button',{class:'btn ghost sm',type:'button',onclick:()=>shareSheet('compartir')},'Compartir o importar alimentos'),
-        h('ul',{class:'list'},foods.map(f=>h('li',{class:'item'},h('div',{class:'grow'},h('div',{class:'t'},f.name),h('div',{class:'small muted num'},f.kcal+' kcal · P '+f.p+' · C '+f.c+' · G '+f.g+' · F '+f.f)),
+        h('ul',{class:'list'},foods.map(f=>h('li',{class:'item'},h('div',{class:'grow'},h('div',{class:'t'},f.name,' ',h('span',{class:'tag'},f.unit==='u'?'por unidad':f.unit==='ml'?'100 ml':'100 g')),h('div',{class:'small muted num'},f.kcal+' kcal · P '+f.p+' · C '+f.c+' · G '+f.g+' · F '+f.f)),
           h('button',{class:'icon-btn',style:'width:38px;height:38px',type:'button','aria-label':'Editar '+f.name,html:IC.edit,onclick:()=>foodSheet(f,rebuild)}))))))
   ]));
 }
@@ -680,9 +694,13 @@ function saveMeal(){
   save('log-'+ym); m.items=[]; Store.lset('meal',m); toast('Comida guardada.');
 }
 function foodSheet(f,after){
-  const d=f?Object.assign({},f):{id:'f'+uid(),name:'',kcal:'',p:'',c:'',g:'',f:''};
+  const d=f?Object.assign({},f):{id:'f'+uid(),name:'',kcal:'',p:'',c:'',g:'',f:'',unit:'g'};
+  if(!d.unit)d.unit='g';
+  const note=h('p',{class:'small muted'},unitNote(d.unit));
   const close=sheet(f?'Editar alimento':'Nuevo alimento',[
-    h('p',{class:'small muted'},'Escribe los valores por cada 100 g del alimento.'),
+    note,
+    h('div',{class:'fld'},h('span',{},'¿Cómo lo mides?'),h('div',{class:'seg'},[['g','Por 100 g'],['ml','Por 100 ml'],['u','Por unidad']].map(([val,l])=>
+      h('button',{type:'button','aria-pressed':String(d.unit===val),onclick:e=>{d.unit=val;note.textContent=unitNote(val);e.currentTarget.parentNode.querySelectorAll('button').forEach(b=>b.setAttribute('aria-pressed',String(b===e.currentTarget)));}},l)))),
     field('fd-n','Nombre','name',d,{type:'text'}),
     h('div',{class:'grid2'},field('fd-k','Calorías','kcal',d,{unit:'kcal'}),field('fd-p','Proteínas','p',d,{unit:'g'})),
     h('div',{class:'grid3'},field('fd-c','Carbohidratos','c',d,{unit:'g'}),field('fd-g','Grasas','g',d,{unit:'g'}),field('fd-f','Fibra','f',d,{unit:'g'}))
@@ -695,10 +713,11 @@ function foodSheet(f,after){
       save('foods'); close(); after();
     }},'Guardar')]);
 }
+function unitNote(u){return u==='u'?'Escribe los valores de 1 unidad (1 huevo, 1 plátano…).':u==='ml'?'Escribe los valores por cada 100 ml.':'Escribe los valores por cada 100 g.';}
 function mealView(m){
   return h('div',{class:'item',style:'align-items:flex-start;flex-direction:column;gap:6px'},
     h('div',{class:'row sb',style:'width:100%'},h('div',{},h('span',{class:'tag'},m.type),' ',h('span',{class:'small muted'},m.time)),h('b',{class:'num'},r0(m.t.kcal)+' kcal')),
-    h('div',{class:'small'},m.items.map(i=>i.grams+' g '+i.name.toLowerCase()).join(', ')),
+    h('div',{class:'small'},m.items.map(i=>i.grams+' '+unitSuf(i.unit)+' '+i.name.toLowerCase()).join(', ')),
     h('div',{class:'small muted num'},'P '+r1(m.t.p)+' · C '+r1(m.t.c)+' · G '+r1(m.t.g)+' · F '+r1(m.t.f)));
 }
 function renderToday(el){
@@ -865,6 +884,10 @@ setInterval(()=>{
     if(hr>=W.from&&hr<W.to&&todayMl()<W.goal) fireReminder();
     scheduleNext();
   }
+  if(S.loaded&&!NATIVE()&&S.habits.notif.on&&document.hidden&&S.habits.notif.lastFired!==S.today){
+    const n=new Date(), [hh,mm]=String(S.habits.notif.time||'20:00').split(':').map(x=>num(x,0));
+    if(n.getHours()===hh&&n.getMinutes()===mm){S.habits.notif.lastFired=S.today;save('habits');showSys('Forja · Hábitos','Toca para marcar los hábitos de hoy.');}
+  }
   if(S.tab==='agua') updateCountdown();
 },1000);
 document.addEventListener('visibilitychange',()=>{if(!document.hidden&&wakeSentinel===null&&$('#w-wake')&&$('#w-wake').checked)setWake(true);});
@@ -960,11 +983,13 @@ function calCard(sim,draw){
   const cells=WD.map(l=>h('div',{class:'h'},l));
   for(let i=0;i<lead;i++) cells.push(h('div'));
   for(let d=1;d<=dim;d++){
-    const date=new Date(y,m,d), k=ymd(date), rec=T.days[k], ph=S.photos[k], fut=k>S.today;
+    const date=new Date(y,m,d), k=ymd(date), rec=T.days[k], ph=S.photos[k];
+    const thumb=S.thumbs[k]||(ph&&ph.imgs&&ph.thumb&&ph.imgs[ph.thumb])||(ph&&ph.imgs&&Object.values(ph.imgs)[0]);
+    const fut=k>S.today;
     const s=sim.status[k]||(isRestDay(date)?'rest':'');
-    cells.push(h('button',{class:'day'+(k===S.today?' today':'')+(ph?' has':'')+(fut?' fut':'')+(s&&s!=='pending'?' s-'+s:''),type:'button',
-      'aria-label':fmtDate(k)+(rec?(rec.st==='yes'?', entrenaste':', no entrenaste'):'')+(ph?', con foto':''),onclick:()=>daySheet(k,draw)},
-      ph?h('img',{src:ph.img,alt:'',loading:'lazy'}):null,h('span',{class:'n'},d),
+    cells.push(h('button',{class:'day'+(k===S.today?' today':'')+(thumb?' has':'')+(fut?' fut':'')+(s&&s!=='pending'?' s-'+s:''),type:'button',
+      'aria-label':fmtDate(k)+(rec?(rec.st==='yes'?', entrenaste':', no entrenaste'):'')+(thumb?', con foto':''),onclick:()=>daySheet(k,draw)},
+      thumb?h('img',{src:thumb,alt:'',loading:'lazy'}):null,h('span',{class:'n'},d),
       rec?h('span',{class:'m'+(rec.st==='no'?' no':''),html:rec.st==='yes'?IC.check:IC.x}):null));
   }
   const nav=n=>{const d=new Date(y,m+n,1);S.cal={y:d.getFullYear(),m:d.getMonth()};draw();};
@@ -975,41 +1000,85 @@ function calCard(sim,draw){
     h('div',{class:'legend'},h('span',{},'✓ entrenaste'),h('span',{},'✕ no entrenaste'),h('span',{},'fondo gris = descanso')),
     h('p',{class:'small muted',style:'margin:0'},'Toca un día para ponerle foto o marcar si entrenaste.'));
 }
+const SLOTS=[['cuerpo','Cuerpo'],['brazo','Brazo'],['pierna','Pierna']];
+function slotCount(id){return Object.values(S.photos).filter(p=>p.imgs&&p.imgs[id]).length;}
 function viewInicio(v){
   const box=h('div',{class:'stack'}); v.append(box);
-  const vidBox=h('div'); let lastN=-1;
+  const vidBox=h('div'); let lastN=-1; const sel={cuerpo:true,brazo:true,pierna:true};
   const drawVid=()=>{
-    const n=Object.keys(S.photos).length; if(n===lastN) return; lastN=n;
+    const counts=SLOTS.map(([id])=>[id,slotCount(id)]), total=counts.reduce((a,[,n])=>a+n,0);
+    if(total===lastN) return; lastN=total;
     const secIn={s:0.6};
     vidBox.replaceChildren(card('Video del cambio',[
-      h('p',{class:'small muted'},'Une las fotos del calendario, en orden de fecha, en un solo video.'),
+      h('p',{class:'small muted'},'Elige qué parte quieres unir en video, con las fotos que le pusiste en el calendario de cada día.'),
+      h('div',{class:'stack',style:'gap:6px'},counts.map(([id,n])=>toggle('vid-'+id,SLOTS.find(x=>x[0]===id)[1]+' ('+n+' fotos)',sel[id],on=>{sel[id]=on;}))),
       field('p-sec','Segundos por foto','s',secIn,{unit:'s'}),
-      h('button',{class:'btn',type:'button',disabled:n<2,onclick:()=>buildVideo(Math.max(0.2,Math.min(3,secIn.s||0.6)),()=>$('#vid-out'))},n<2?'Necesitas 2 fotos o más':'Crear video'),
-      h('div',{id:'vid-out'})]));
+      h('button',{class:'btn',type:'button',onclick:()=>{
+        const cats=SLOTS.map(([id])=>id).filter(id=>sel[id]&&slotCount(id)>=2);
+        if(!cats.length) return toast('Elige una parte con 2 fotos o más.');
+        buildVideos(cats,Math.max(0.2,Math.min(3,secIn.s||0.6)),()=>$('#vid-out'));
+      }},'Crear video(s)'),
+      h('div',{id:'vid-out',class:'stack'})]));
   };
   const draw=()=>{const sim=trainSim();box.replaceChildren(streakCard(sim,draw),calCard(sim,draw),vidBox);drawVid();};
   draw();
   loadPhotos().then(()=>{if(S.tab==='inicio')draw();});
 }
+async function saveThumbFor(k){
+  const rec2=S.photos[k];
+  if(!rec2||!rec2.imgs||!Object.keys(rec2.imgs).length){delete S.thumbs[k];Store.del('thumb-'+k);return;}
+  const slot=(rec2.thumb&&rec2.imgs[rec2.thumb])?rec2.thumb:Object.keys(rec2.imgs)[0];
+  try{S.thumbs[k]=await makeThumb(rec2.imgs[slot]);save('thumb-'+k);}catch(e){}
+}
 function daySheet(k,redraw){
-  const fut=k>S.today, T=S.train, rec=T.days[k], ph=S.photos[k], date=parseYmd(k);
+  const fut=k>S.today, T=S.train, rec=T.days[k];
+  const ph=S.photos[k]||{date:k,weight:'',imgs:{}};
+  const date=parseYmd(k);
   const rs=S.routines.list.filter(r=>r.days.includes(wdIndex(date)));
-  const meals=dayMeals(k), kc=meals.length?r0(sumOf(meals,m=>m.t).kcal):0;
-  let close; let armed=false;
+  const meals=dayMeals(k), mt=sumOf(meals,m=>m.t);
+  const ml=S.water.days[k]||0;
+  const checks=hMarks(date.getFullYear(),date.getMonth()), dnum=date.getDate();
+  const doneHabits=S.habits.list.filter(hb=>checks[hb.id+'-'+dnum]);
+  let close;
   const refresh=()=>{close();redraw();daySheet(k,redraw);};
-  const wIn={w:ph&&ph.weight||''};
-  const pick=async f=>{if(!f)return;try{const img=await toJpeg(f);S.photos[k]={date:k,weight:wIn.w?num(wIn.w,0)||'':'',img};save('photo-'+k);toast(ph?'Foto reemplazada.':'Foto guardada.');refresh();}catch(e){toast('No se pudo leer esa foto.');}};
-  const mk=(id,label,cls,cap)=>{const inp=h('input',{id,type:'file',accept:'image/*',class:'sr',capture:cap?'user':null,onchange:e=>{pick(e.target.files[0]);e.target.value='';}});return [inp,h('label',{class:'btn '+cls,for:id,style:'text-align:center;display:block'},label)];};
-  const [i1,l1]=mk('d-cam','Cámara','alt',true), [i2,l2]=mk('d-gal','Galería','ghost',false);
+  const wIn={w:ph.weight||''};
+  const ensure=()=>{if(!S.photos[k])S.photos[k]={date:k,weight:'',imgs:{}};return S.photos[k];};
+  const pick=async(slot,file)=>{
+    if(!file) return;
+    try{const img=await toJpeg(file); const rec2=ensure(); rec2.imgs[slot]=img; if(!rec2.thumb) rec2.thumb=slot;
+      save('photo-'+k); await saveThumbFor(k); toast('Foto guardada.'); refresh();}
+    catch(e){toast('No se pudo leer esa foto.');}
+  };
+  const delSlot=async slot=>{
+    const rec2=S.photos[k]; if(!rec2) return;
+    delete rec2.imgs[slot]; if(rec2.thumb===slot) rec2.thumb=Object.keys(rec2.imgs)[0]||null;
+    if(!Object.keys(rec2.imgs).length){delete S.photos[k];Store.del('photo-'+k);} else save('photo-'+k);
+    await saveThumbFor(k); refresh();
+  };
   const mark=(st,label)=>h('button',{type:'button','aria-pressed':String(!!(rec&&rec.st===st)),onclick:()=>{setTrain(k,rec&&rec.st===st?null:st);refresh();}},label);
+  const slotCard=([id,label])=>{
+    const has=ph.imgs&&ph.imgs[id];
+    const mk=(iid,lbl,cls,cap)=>{const inp=h('input',{id:iid,type:'file',accept:'image/*',class:'sr',capture:cap?'user':null,onchange:e=>{pick(id,e.target.files[0]);e.target.value='';}});return [inp,h('label',{class:'btn sm '+cls,for:iid,style:'text-align:center;display:block'},lbl)];};
+    const [c1,c2]=mk('d-cam-'+id,'Cámara','alt',true), [g1,g2]=mk('d-gal-'+id,'Galería','ghost',false);
+    return h('div',{class:'card tint',style:'padding:10px;gap:8px'},
+      h('div',{class:'row sb'},h('b',{class:'small'},label),has?h('button',{class:'link small',type:'button',onclick:()=>delSlot(id)},'Borrar'):null),
+      has?h('img',{class:'bigimg',style:'max-height:34vh',src:ph.imgs[id],alt:'Foto de '+label}):h('p',{class:'small muted',style:'margin:0'},'Sin foto.'),
+      h('div',{class:'grid2'},c1,c2,g1,g2));
+  };
+  const haveSlots=SLOTS.filter(([id])=>ph.imgs&&ph.imgs[id]);
+  const thumbPicker=haveSlots.length>1?h('div',{class:'fld'},h('span',{},'Miniatura del calendario'),h('div',{class:'chips'},
+    haveSlots.map(([id,label])=>h('button',{class:'chip',type:'button','aria-pressed':String(ph.thumb===id),onclick:async()=>{ph.thumb=id;save('photo-'+k);await saveThumbFor(k);refresh();}},label)))):null;
   const body=[
-    h('p',{class:'small muted',style:'margin:0'},(isRestDay(date)?'Día de descanso':rs.length?'Toca: '+rs.map(r=>r.name).join(' + '):'Sin rutina asignada')+(kc?' · Comiste '+kc+' kcal':'')),
+    h('p',{class:'small muted',style:'margin:0'},isRestDay(date)?'Día de descanso':rs.length?'Toca: '+rs.map(r=>r.name).join(' + '):'Sin rutina asignada'),
     fut?h('p',{class:'muted'},'Este día todavía no llega.'):h('div',{class:'stack',style:'gap:10px'},
       h('div',{class:'fld'},h('span',{},'¿Entrenaste?'),h('div',{class:'seg'},mark('yes','Sí'),mark('no','No'))),
-      ph?h('img',{class:'bigimg',src:ph.img,alt:'Foto del '+fmtDate(k)}):null,
-      field('d-w','Peso (opcional)','w',wIn,{unit:'kg',on:()=>{if(S.photos[k]){S.photos[k].weight=wIn.w?num(wIn.w,0)||'':'';save('photo-'+k);}}}),
-      h('div',{class:'grid2'},i1,l1,i2,l2),
-      ph?h('button',{class:'btn danger',type:'button',onclick:e=>{if(!armed){armed=true;e.currentTarget.textContent='Toca otra vez para borrar';return;}delete S.photos[k];Store.del('photo-'+k);refresh();}},'Borrar foto'):null)
+      field('d-w','Peso (opcional)','w',wIn,{unit:'kg',on:()=>{ensure().weight=wIn.w?num(wIn.w,0)||'':'';save('photo-'+k);}}),
+      h('div',{class:'stack',style:'gap:8px'},SLOTS.map(slotCard)),thumbPicker),
+    h('details',{class:'in'},h('summary',{},'Resumen del día'),h('div',{class:'stack',style:'margin-top:10px;gap:10px'},
+      h('div',{class:'mac'},h('div',{class:'row sb'},h('span',{},'Comida'),h('span',{class:'num'},r0(mt.kcal)+' kcal')),
+        meals.length?h('p',{class:'small muted',style:'margin:0'},'P '+r1(mt.p)+' · C '+r1(mt.c)+' · G '+r1(mt.g)+' · F '+r1(mt.f)+' g'):h('p',{class:'small muted',style:'margin:0'},'No se registró comida.')),
+      h('div',{class:'row sb'},h('span',{class:'small'},'Agua'),h('span',{class:'num small'},ml+' / '+S.water.goal+' ml')),
+      h('div',{},h('span',{class:'small'},'Hábitos: '),h('span',{class:'small muted'},doneHabits.length?doneHabits.map(x=>x.name).join(', '):'ninguno marcado'))))
   ];
   close=sheet(fmtDate(k),body);
 }
@@ -1039,7 +1108,11 @@ function viewHabitos(v){
         h('div',{class:'monthnav'},h('button',{class:'icon-btn',type:'button','aria-label':'Mes anterior',html:IC.prev,onclick:()=>nav(-1)}),h('b',{},monthTitle(y,m)),
           h('button',{class:'icon-btn',type:'button','aria-label':'Mes siguiente',html:IC.next,onclick:()=>nav(1)})),
         h('div',{class:'stats'},stat(pct,'%','Cumplimiento del mes','hi'),stat(tot+'/'+goal,'','Días cumplidos')),
-        isCur&&L.length?h('p',{class:'small muted',style:'margin:0'},'Hoy: '+L.filter(hb=>checks[hb.id+'-'+td]).length+' de '+L.length+' hábitos.'+(best&&cnt(best)?' Vas mejor en «'+best.name+'».':'')):null]),
+        isCur&&L.length?h('p',{class:'small muted',style:'margin:0'},'Hoy: '+L.filter(hb=>checks[hb.id+'-'+td]).length+' de '+L.length+' hábitos.'+(best&&cnt(best)?' Vas mejor en «'+best.name+'».':'')):null,
+        h('div',{class:'row sb'},h('label',{for:'hb-not',class:'grow small'},'Recordarme marcar mis hábitos'),
+          h('div',{class:'switch'},h('input',{id:'hb-not',type:'checkbox',checked:S.habits.notif.on,onchange:e=>{S.habits.notif.on=e.target.checked;save('habits');pushHabitSchedule();draw();}}),h('i'))),
+        S.habits.notif.on?h('div',{class:'row'},h('div',{class:'inp',style:'width:120px'},h('input',{type:'time',value:S.habits.notif.time,onchange:e=>{S.habits.notif.time=e.target.value||'20:00';save('habits');pushHabitSchedule();}})),
+          h('span',{class:'small muted'},'hora del aviso')):null]),
       L.length?card('Progreso del mes',[
         h('div',{class:'stack',style:'gap:10px'},L.map(hb=>{const n=cnt(hb),p=hb.goal?Math.round(n/hb.goal*100):0,c=p>=70?'ok':p>=40?'warn':'bad';
           return h('div',{class:'mac'},h('div',{class:'row sb'},h('span',{},hb.name),h('span',{class:'num',style:'color:var(--'+c+');font-weight:700'},p+'%')),
@@ -1261,13 +1334,34 @@ async function scheduleNative(){
     if(list.length) await LN.schedule({notifications:list});
   }catch(e){}
 }
+function markAllHabitsToday(){
+  const now=new Date(), checks=hMarks(now.getFullYear(),now.getMonth()), d=now.getDate();
+  S.habits.list.forEach(hb=>{checks[hb.id+'-'+d]=true;});
+  save('hab-'+hKey(now.getFullYear(),now.getMonth())); toast('Marcados todos tus hábitos de hoy.');
+  if(S.tab==='habitos') go('habitos');
+}
+async function scheduleHabitsNative(){
+  if(!NATIVE()) return; const LN=getPlug('LocalNotifications'); if(!LN) return;
+  try{
+    await LN.cancel({notifications:[{id:3000}]});
+    const N=S.habits.notif; if(!N.on) return;
+    const [hh,mm]=String(N.time||'20:00').split(':').map(x=>num(x,0));
+    await LN.schedule({notifications:[{id:3000,title:'Forja · Hábitos',body:'Toca para marcar los hábitos de hoy.',schedule:{on:{hour:hh,minute:mm},allowWhileIdle:true,repeats:true},channelId:'habitos',actionTypeId:'HABITS'}]});
+  }catch(e){}
+}
+let pushHT=null;
+function pushHabitSchedule(){clearTimeout(pushHT);pushHT=setTimeout(scheduleHabitsNative,800);}
 async function initNative(){
   if(!NATIVE()) return; const LN=getPlug('LocalNotifications'); if(!LN) return;
   try{
     await LN.createChannel({id:'agua',name:'Recordatorio de agua',importance:4,vibration:true});
-    await LN.registerActionTypes({types:[{id:'WATER',actions:[{id:'drank',title:'Bebí 250 ml'}]}]});
-    LN.addListener('localNotificationActionPerformed',ev=>{if(ev&&ev.actionId==='drank'){addWater(250);toast('Anotados 250 ml.');}});
-    scheduleNative();
+    await LN.createChannel({id:'habitos',name:'Recordatorio de hábitos',importance:4,vibration:true});
+    await LN.registerActionTypes({types:[{id:'WATER',actions:[{id:'drank',title:'Bebí 250 ml'}]},{id:'HABITS',actions:[{id:'allDone',title:'Hechos todos'}]}]});
+    LN.addListener('localNotificationActionPerformed',ev=>{
+      if(ev&&ev.actionId==='drank'){addWater(250);toast('Anotados 250 ml.');}
+      else if(ev&&ev.actionId==='allDone'){markAllHabitsToday();}
+    });
+    scheduleNative(); scheduleHabitsNative();
   }catch(e){}
 }
 /* Copia la configuración del agua donde el service worker pueda leerla (intento de aviso en segundo plano). */
@@ -1298,7 +1392,18 @@ async function drawSys(el){
 }
 
 /* ---------- PROGRESO (utilidades de foto y video) ---------- */
-function loadImg(src){return new Promise((res,rej)=>{const i=new Image();i.onload=()=>res(i);i.onerror=rej;i.src=src;});}
+function migratePhoto(p){
+  if(!p) return p;
+  if(!p.imgs){const imgs={}; if(p.img) imgs.cuerpo=p.img; p=Object.assign({},p,{imgs,thumb:p.thumb||(imgs.cuerpo?'cuerpo':null)}); delete p.img;}
+  return p;
+}
+function loadImg(src){return new Promise((res,rej)=>{if(!src){rej(new Error('sin imagen'));return;}const i=new Image();i.onload=()=>res(i);i.onerror=rej;i.src=src;});}
+async function makeThumb(dataUrl,max=160,q=0.55){
+  const im=await loadImg(dataUrl);
+  const iw=im.naturalWidth||im.width, ih=im.naturalHeight||im.height, s=Math.min(1,max/Math.max(iw,ih));
+  const cv=document.createElement('canvas'); cv.width=Math.max(1,Math.round(iw*s)); cv.height=Math.max(1,Math.round(ih*s));
+  cv.getContext('2d').drawImage(im,0,0,cv.width,cv.height); return cv.toDataURL('image/jpeg',q);
+}
 async function toJpeg(file,max=800,q=0.72){
   let src,w,h2;
   try{const b=await createImageBitmap(file,{imageOrientation:'from-image'});src=b;w=b.width;h2=b.height;}
@@ -1306,35 +1411,56 @@ async function toJpeg(file,max=800,q=0.72){
   const s=Math.min(1,max/Math.max(w,h2)); const cv=document.createElement('canvas'); cv.width=Math.round(w*s); cv.height=Math.round(h2*s);
   cv.getContext('2d').drawImage(src,0,0,cv.width,cv.height); return cv.toDataURL('image/jpeg',q);
 }
-async function buildVideo(sec,outFn){
-  const out=outFn(); if(!out) return;
-  const list=Object.values(S.photos).sort((a,b)=>a.date<b.date?-1:1);
-  out.replaceChildren(h('p',{class:'small muted'},'Creando video…'));
-  const imgs=await Promise.all(list.map(p=>loadImg(p.img)));
-  const W=540,H=720, cv=h('canvas',{width:W,height:H,class:'vid'}); out.replaceChildren(cv);
+async function buildOneVideo(cat,sec,label){
+  const list=Object.values(S.photos).filter(p=>p.imgs&&p.imgs[cat]).sort((a,b)=>a.date<b.date?-1:1);
+  const box=h('div',{class:'card tint'},h('b',{},label),h('p',{class:'small muted',style:'margin:8px 0 0'},'Creando…'));
+  const settled=await Promise.allSettled(list.map(p=>loadImg(p.imgs[cat])));
+  const ok=[]; settled.forEach((r,i)=>{if(r.status==='fulfilled')ok.push({img:r.value,p:list[i]});});
+  if(ok.length<2){box.replaceChildren(h('b',{},label),h('p',{class:'small',style:'color:var(--bad);margin:8px 0 0'},'No hay suficientes fotos legibles de '+label.toLowerCase()+'.'));return box;}
+  const W=540,H=720, cv=h('canvas',{width:W,height:H,class:'vid'});
   const ctx=cv.getContext('2d');
-  const draw=(im,a)=>{ctx.globalAlpha=a;const s=Math.max(W/im.width,H/im.height),w=im.width*s,hh=im.height*s;ctx.drawImage(im,(W-w)/2,(H-hh)/2,w,hh);ctx.globalAlpha=1;};
-  const label=p=>{ctx.fillStyle='rgba(0,0,0,.5)';ctx.fillRect(0,H-64,W,64);ctx.fillStyle='#fff';ctx.font='600 26px "DM Sans",system-ui,sans-serif';ctx.textAlign='left';ctx.fillText(fmtDate(p.date),20,H-24);
+  const draw=im=>{const s=Math.max(W/im.width,H/im.height),w=im.width*s,hh=im.height*s;ctx.drawImage(im,(W-w)/2,(H-hh)/2,w,hh);};
+  const lab=p=>{ctx.fillStyle='rgba(0,0,0,.5)';ctx.fillRect(0,H-64,W,64);ctx.fillStyle='#fff';ctx.font='600 26px "DM Sans",system-ui,sans-serif';ctx.textAlign='left';ctx.fillText(fmtDate(p.date),20,H-24);
     if(p.weight){ctx.textAlign='right';ctx.fillText(p.weight+' kg',W-20,H-24);ctx.textAlign='left';}};
-  const frame=(i,k)=>{ctx.fillStyle='#000';ctx.fillRect(0,0,W,H);draw(imgs[i],1);if(i<imgs.length-1&&k>0.75)draw(imgs[i+1],(k-0.75)/0.25);label(list[k>0.75&&i<imgs.length-1&&k>0.9?i+1:i]);};
-  let rec=null; const chunks=[];
+  let rec=null, chunks=[], track=null, manual=false;
   if(window.MediaRecorder&&cv.captureStream){
-    try{const mt=['video/webm;codecs=vp9','video/webm;codecs=vp8','video/webm'].find(t=>MediaRecorder.isTypeSupported(t));
-      rec=new MediaRecorder(cv.captureStream(30),mt?{mimeType:mt,videoBitsPerSecond:2500000}:undefined);
-      rec.ondataavailable=e=>{if(e.data&&e.data.size)chunks.push(e.data);}; rec.start(250);}catch(e){rec=null;}
+    try{
+      const mt=['video/webm;codecs=vp9','video/webm;codecs=vp8','video/webm'].find(t=>MediaRecorder.isTypeSupported(t));
+      const stream=cv.captureStream(0); track=stream.getVideoTracks()[0]; manual=!!(track&&track.requestFrame);
+      rec=new MediaRecorder(stream,mt?{mimeType:mt,videoBitsPerSecond:2000000}:undefined);
+      rec.ondataavailable=e=>{if(e.data&&e.data.size)chunks.push(e.data);};
+      rec.start();
+    }catch(e){rec=null;}
   }
-  const total=sec*imgs.length*1000, t0=performance.now();
-  await new Promise(res=>{const f=now=>{const t=now-t0;if(t>=total){res();return;}const i=Math.min(imgs.length-1,Math.floor(t/(sec*1000)));frame(i,(t-i*sec*1000)/(sec*1000));requestAnimationFrame(f);};requestAnimationFrame(f);});
-  frame(imgs.length-1,0); await new Promise(r=>setTimeout(r,250));
-  if(!rec) return out.append(h('p',{class:'small muted'},'Tu navegador no puede grabar el video, pero la vista previa ya se reprodujo.'));
-  await new Promise(r=>{rec.onstop=r;rec.stop();});
+  /* Dibuja y pide cada fotograma a mano (requestFrame), en vez de fiarse del reloj del navegador:
+     así la grabación no sale en blanco o negro si la pantalla se queda sin pintar a tiempo. */
+  const ms=Math.max(200,Math.round(sec*1000));
+  for(let i=0;i<ok.length;i++){
+    ctx.fillStyle='#000'; ctx.fillRect(0,0,W,H); draw(ok[i].img); lab(ok[i].p);
+    if(manual){try{track.requestFrame();}catch(e){}}
+    box.replaceChildren(h('b',{},label),cv,h('p',{class:'small muted',style:'margin:8px 0 0'},(i+1)+' / '+ok.length));
+    await new Promise(r=>setTimeout(r,ms));
+  }
+  if(manual){try{track.requestFrame();}catch(e){}}
+  await new Promise(r=>setTimeout(r,200));
+  if(!rec){box.replaceChildren(h('b',{},label),cv,h('p',{class:'small muted'},'Tu navegador no puede grabar video aquí; se queda la vista fija de arriba.'));return box;}
+  await new Promise(r=>{rec.onstop=r;try{rec.stop();}catch(e){r();}});
   const blob=new Blob(chunks,{type:'video/webm'});
+  if(!blob.size){box.replaceChildren(h('b',{},label),h('p',{class:'small',style:'color:var(--bad);margin:8px 0 0'},'No se pudo grabar el video en este dispositivo.'));return box;}
   let url=null; try{url=URL.createObjectURL(blob);}catch(e){}
   const dl=await getDl();
-  out.replaceChildren(url?h('video',{class:'vid',controls:true,playsinline:true,src:url}):cv,
-    dl?h('button',{class:'btn alt',style:'margin-top:10px;width:100%',type:'button',onclick:async()=>{try{await dl.save({filename:'mi-cambio-fisico.webm',data:blob});toast('Video guardado.');}catch(e){if(e&&e.code!=='declined')toast('No se pudo guardar el video.');}}},'Guardar video')
+  box.replaceChildren(h('b',{},label),url?h('video',{class:'vid',controls:true,playsinline:true,src:url}):cv,
+    dl?h('button',{class:'btn alt',style:'margin-top:8px;width:100%',type:'button',onclick:async()=>{try{await dl.save({filename:'cambio-'+cat+'.webm',data:blob});toast('Video guardado.');}catch(e){if(e&&e.code!=='declined')toast('No se pudo guardar.');}}},'Guardar video de '+label.toLowerCase())
        :h('p',{class:'small muted'},'Guardar archivos no está disponible en esta vista.'));
+  return box;
 }
+async function buildVideos(cats,sec,outFn){
+  const out=outFn(); if(!out) return;
+  out.replaceChildren(h('p',{class:'small muted'},'Creando '+cats.length+' video(s)…'));
+  const boxes=[];
+  for(const cat of cats){ boxes.push(await buildOneVideo(cat,sec,SLOTS.find(x=>x[0]===cat)[1])); out.replaceChildren(...boxes); }
+}
+
 
 /* ---------- arranque ---------- */
 function renderHead(){ $('#today').textContent=fmtLong(new Date()); }
